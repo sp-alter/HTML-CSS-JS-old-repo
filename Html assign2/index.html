@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <style>
+        select[name="field"] option:checked + option {
+          color: gray;
+        }
+      </style> -->
+      <style>
+        .gray-text {
+          color: gray;
+        }
+      </style>
+</head>
+
+    
+
+ <body>
+  <h1>FORMS</h1>
+ 
+  <form action="index2.html" >
+        <label for="name">Name </label>
+        <input type="text" name="name" placeholder="name" id="name" value=""><br><br>
+
+        <label for="email">Email Address</label>
+        <input type="email" name="email" placeholder="email" id="email" required><br><br>
+
+        <label for="password">Password</label>
+        <input type="password" name="password" placeholder="password" id="password"><br><br>
+
+        <p>Language</p>
+          
+          <input type="radio" name="language" id="react" value="React">
+          <label for="react">React</label><br>
+
+          <input type="radio" name="language" id="angular" value="Angular">
+          <label for="angular">Angular</label><br>
+
+          <input type="radio" name="language" id="vue" value="Vue">
+          <label for="vue"> Vue </label><br>
+
+        
+        <p>Course</p>
+          
+        <input type="checkbox" name="course1" id="mern" value="MERN"  required>
+        <label for="mean">MERN</label><br>
+        
+        <input type="checkbox" name="course2" value="MEAN" id="mean">
+        <label for="mern">MEAN</label><br>
+        
+        <input type="checkbox" name="course3" id="mevn" value="MEVN">
+        <label for="mevn">MEVN</label><br><br>
+
+        
+        
+        <label for="field">Field:</label><br>
+
+          
+        <select name="field" id="field">
+            <option value="Default">Select one Option </option>
+          <option value="Front End">Front End</option>
+          <option value="backend">Back End</option>
+          <option value="full stack">Full Stack</option>
+        </select><br>
+        <br>
+        <textarea name="textarea" cols="30" rows="10"></textarea><br><br>
+
+        <label for="phn">Phone Number</label>
+        <input type="number" name="phn" id="phn">
+        
+    
+    <button>submit</button>
+        <h1>TABLES</h1>
+        <a href="./table.html">Click here</a>
+      </form>
+
+      
+      
+      
+    
+
+          <!-- <form action="./index1.html" method="get">
+              <h1>FORMS</h1>
+              <strong>
+                  <label for="name">Name</label>
+                  <input type="text" placeholder="name" id="name" name="name" autocomplete="true" required><br><br>
+                  <label for="email">Email Address</label>
+                  <input type="email" placeholder="email" id="email" name="email" autocomplete="true" required><br><br>
+                  <label for="password">Password</label>
+                  <input type="password" placeholder="password" id="password" name="password"
+                      pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" autocomplete="true" required><br><br>
+                  <label for="language">Language</label><br><br>
+                  <input type="radio" value="React" placeholder="language" id="react" name="language" autocomplete="true"
+                      required><label for="react">React</label><br>
+                  <input type="radio" value="Angular" placeholder="language" id="angular" name="language" autocomplete="true"
+                      required><label for="angular">Angular</label><br>
+                  <input type="radio" value="Vue" placeholder="language" id="vue" name="language" autocomplete="true"
+                      required><label for="vue">Vue</label><br><br>
+                  <label for="choice">Course</label><br><br>
+                  <input type="checkbox" value="MERN" placeholder="choice" id="mern" name="Course1" autocomplete="true"
+                      required><label for="mern">MERN</label><br>
+                  <input type="checkbox" value="MEAN" placeholder="choice" id="mean" name="Course2" autocomplete="true"
+                      required><label for="mean">MEAN</label><br>
+                  <input type="checkbox" value="MEVN" placeholder="choice" id="mevn" name="Course3"><label
+                      for="mevn">MEVN</label><br><br>
+                  <label for="drop">Field:</label><br>
+                  <select name="Field" id="drop" required>
+                      <option value="FrontEnd">Front End</option>
+                      <option value="BackEnd">Bank End</option>
+                      <option value="Full Stack">Full Stack</option>
+                  </select>
+                  <br><br>
+                  <textarea cols="30" rows="8" placeholder=""></textarea>
+                  <br><br>
+                  <label for="docs">Upload your documents here:</label><br>
+                  <input type="file" id="docs" name="" value="">
+                  <br><br>
+      
+                  <label for="PhoneNo">Phone Number</label>
+                  <input type="tel" placeholder="" id="PhoneNo" name="PhoneNo" pattern="[0-9]{10}" required>
+      
+                  <button>Submit</button>
+                  <h1>TABLES</h1>
+                  <a href="./index2.html">Click Here</a>
+              </strong>
+      
+      
+          </form> -->
+      
+      </body>
+
+</html>

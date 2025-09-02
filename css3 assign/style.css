@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: grey;
+}
+.first-box {
+  border: 8px solid red;
+  color: maroon;
+  background-color: white;
+  text-align: center;
+  width: 33%;
+  margin: auto;
+  border-radius: 20px;
+  box-shadow: 8px 8px 0px rgb(119, 4, 119);
+  padding: 20px 5px;
+  text-shadow: 2px 2px 3px rgb(119, 4, 119);
+  font-style: italic;
+  line-height: 45px;
+}
+.box {
+  border: 8px solid green;
+  height: 650px;
+}
+.second-box {
+  border: 8px solid red;
+  width: 250px;
+  height: 250px;
+  border-radius: 20px;
+  text-align: center;
+  background-color: white;
+  box-shadow: 8px 8px 0px rgb(119, 4, 119);
+  text-shadow: 2px 2px 3px rgb(119, 4, 119);
+  line-height: 28px;
+  padding: 10px;
+  color: black;
+  position: relative;
+  margin-bottom: 50px ;
+}
+
+.sub-box-1 {
+  float: left;
+  clear: left;
+  /* position: relative; */
+  /* font-size: 32px; */
+  /* color: black; */
+  /* text-shadow: 2px 2px 3px rgb(119, 4, 119); */
+  font-weight: bolder;
+  line-height: 40px;
+}
+.sub-box-1-2 {
+  float: right;
+  place-items: center;
+  margin-right: 60px;
+  background-size: cover;
+}
+.sub-box-2-1 {
+  float: left;
+  clear: left;
+  text-align: left;
+  font-weight: bolder;
+}
+.sub-box-2-2 {
+  /* position: relative; */
+  float: right;
+  margin-right: 60px;
+}
+.subHead {
+  font-size: 25px;
+  color: black;
+  text-shadow: 2px 2px 3px rgb(119, 4, 119);
+  font-weight: bolder;
+}
+.offer-box {
+  border: 8px solid red;
+  position: fixed;
+  left: 30%;
+  color: maroon;
+  border-radius: 20px;
+  display: flex; /*for different text in same row*/
+  justify-content: space-between; /*space bet. different texts*/
+  padding: 10px 30px;
+  width: 35%;
+  background-color: rgb(146, 230, 21);
+  box-shadow: 8px 8px 0px rgb(119, 4, 119);
+}
+
+.thirdbox {
+  border: 6px solid purple;
+  background-color: green;
+  width: 50%;
+  height: 480px;
+  margin:20px auto; /* for center the box*/
+}
+.thirdbox-heading {
+  font-size: 30px;
+  font-weight: bolder;
+  text-align: center;
+  padding: 20px 0px;
+}
+.thirdbox-upper1 {
+    width: 50%;
+    height: 200px;
+    float: left;
+  border: 2px solid grey;
+  text-align: center;
+  background-color: rgb(235, 227, 116);
+  line-height: 27px;
+  font-style: italic;
+  font-weight: bold;
+}
+.thirdbox-upper2 {
+    width: 50%;
+    height: 200px;
+    float: right;
+    /* clear: right; */
+  border: 2px solid grey;
+  text-align: center;
+  background-color: rgb(235, 227, 116);
+  font-style: italic;
+  font-weight: bold;
+  line-height: 27px;
+}
+.thirdbox-lower {
+    width: 102%;
+    height: 200px;
+    clear: both;
+    /* float: left; */
+  border: 6px solid green;
+  background-color: rgb(235, 227, 116);
+  text-align: center;
+  font-style: italic;
+  font-weight: bold;
+  line-height: 33px;
+}
